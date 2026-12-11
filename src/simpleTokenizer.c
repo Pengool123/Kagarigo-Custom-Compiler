@@ -80,8 +80,11 @@ void addToken(TokenType type, char *value) {
                 tempToken.value.str = (char*)value;
                 break;
             case TOK_CHAR:
-            case TOK_OPERATOR:
                 tempToken.value.ch = value[1];
+                free(value);
+                break;
+            case TOK_OPERATOR:
+                tempToken.value.ch = value[0];
                 free(value);
                 break;
             case TOK_BOOL:

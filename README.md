@@ -1,6 +1,7 @@
 # Kagarigo (篝語) - A custom compiler  
 
 This is a simple compiler that is supposed to emulate the Japanese language into code.  
+It also has a custom error handling to help the user in case anything goes wrong.  
 
 ## Basic set up
 
